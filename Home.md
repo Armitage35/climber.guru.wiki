@@ -12,7 +12,7 @@ This app will enable climbers to:
 
 ### Review performance
 
-Here are some of the key features this view will enable its users to do
+Here are some of the key features this view will enable its climbers to do
 
 - Data filtering:
   - Select climbing type (boulder, lead, top rope)
@@ -28,11 +28,36 @@ Here are some of the key features this view will enable its users to do
   - Activate data analysis (linear regression, cumulative)
   - Change interval (day, week, month, quarter, year, all)
   - Change system (from point to routes)
+  - Change rating system (V system, Fontainbleau, Yosemite, French)
+- Compare your performance with your friends
+
+### Log climbs
+
+Here are some of the features logging climbs will enable climbers to do:
+
+- Choose grading system (V system, Fontainbleau, Yosemite, French)
+- Choose climbing style
+- Choose a gym
+- Add performance (onsight, flash, redpoint, repeat, attempts)
+- Tag route (slab, dyno, crimp...)
+- Mention a friend
+
+### climber settings
+
+A climber should be able to access and edit the following information about his account:
+
+- Name
+- Picture
+- Cover
+- City and Country
+- A friend list
+- Password mngt
 
 ## Design and iterations
 
 ### Inspirations
 
+- MyClimb
 - Mixpanel: ![Mixpanel](https://i.imgur.com/MsIg5MA.png)
 
 ### Wireframe
