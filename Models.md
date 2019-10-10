@@ -21,6 +21,7 @@ List of fields to include in the user table:
 - City
 - Country
 - Nickname
+- Cover
 - Profile picture (link)
 - Auth0
 - Preffered climb type

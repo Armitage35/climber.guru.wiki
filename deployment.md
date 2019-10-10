@@ -1,0 +1,41 @@
+# Deployment
+
+> This document is intended for dev who intends of deploying this server
+
+## Server
+
+### DB
+
+1 - Initialize the DB by running
+
+```shell
+postgres -D /usr/local/pgsql/data >logfile 2>&1 &
+```
+
+2 - Then, start the DB by running
+
+```shell
+pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start
+```
+
+#### Misc
+
+1- List available DB using
+
+```shell
+psql -l
+```
+
+1- Drop complete DB with
+
+```shell
+drop student
+```
+
+## Knex
+
+> Knex is a tool that enables dev to easily connect and maintain BD
+
+1- Create a migration: knex migrate:make 'migration name'
+1- Run migrations: `knex migrate:latest`
+1- Rollback migrations: `knex migrate:rollback`
