@@ -29,7 +29,7 @@ psql -l
 1- Drop complete DB with
 
 ```shell
-drop student
+drop table
 ```
 
 ## Knex
@@ -38,4 +38,7 @@ drop student
 
 1- Create a migration: knex migrate:make 'migration name'
 1- Run migrations: `knex migrate:latest`
-1- Rollback migrations: `knex migrate:rollback`
+  1- Rollback migrations: `knex migrate:rollback`
+1- Run seed scripts with `knex seed:run`
+
+[Knex cheatsheet](https://devhints.io/knex)
