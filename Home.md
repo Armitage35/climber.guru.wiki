@@ -6,5 +6,6 @@ Welcome to the Climber Guru wiki!
 
 ## Summary
 
-- [Project definition](/project_definition)
-- [Models](/models)
+- [Deployment](deployment)
+- [Models](models)
+- [Project definition](project_definition)

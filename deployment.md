@@ -26,7 +26,7 @@ pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start
 psql -l
 ```
 
-1- Drop complete DB with
+2- Drop complete DB with
 
 ```shell
 drop table
