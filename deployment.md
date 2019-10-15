@@ -41,4 +41,7 @@ drop table
   1- Rollback migrations: `knex migrate:rollback`
 1- Run seed scripts with `knex seed:run`
 
+### Sources and help
+
 [Knex cheatsheet](https://devhints.io/knex)
+[Knex noob video](https://www.youtube.com/watch?v=GbVP4Ac2QAo&list=PL7sCSgsRZ-smPRSrim4bX5TQfRue1jKfw&index=5)
