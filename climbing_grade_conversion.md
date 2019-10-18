@@ -2,6 +2,8 @@
 
 > This document provides a comprehensive details of how we compare grades in Climber Guru
 
+This table was originally sourced from [MEC website](https://www.mec.ca/en/explore/climbing-grade-conversion)
+
 | French | UK     | Australian | UIAA       | North America | V-Scale | UK-Bouldering | Font | Points |
 |--------|--------|------------|------------|---------------|---------|---------------|------|--------|
 | 1-2    | HVD    | 43686      | I-II       | 5.2-3         |         | –             |      | 1      |
